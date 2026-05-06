@@ -1,0 +1,15 @@
+// Geliştirici:Enes Karaerkek
+// Geliştirici İletişim mail:karaerkk00@gmail.com
+//konu: lock-in termometri lazer darbe üreteci.
+
+IO_LOC "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// RX Pini dahili USB-UART (BL702) entegresine bağlı
+IO_LOC "rx" 18;
+IO_PORT "rx" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// PWM çıkışımız (38 Numaralı dış pin)
+// Slew Rate ve Drive ayarlarıyla fiziksel gürültüleri frenliyoruz
+IO_LOC "pwm_out" 38;
+IO_PORT "pwm_out" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=4 SLEW_RATE=SLOW;
